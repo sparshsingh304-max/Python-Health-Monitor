@@ -1,0 +1,26 @@
+{
+  "checks": [
+    {
+      "type": "disk_space",
+      "name": "Disk space",
+      "path": ".",
+      "warn_free_percent": 20,
+      "min_free_percent": 10
+    },
+    {
+      "type": "folder_size",
+      "name": "Project folder size",
+      "path": ".",
+      "warn_folder_mb": 400,
+      "max_folder_mb": 500
+    },
+    {
+      "type": "large_file",
+      "name": "Large files",
+      "path": ".",
+      "warn_file_mb": 50,
+      "max_file_mb": 100,
+      "top": 5
+    }
+  ]
+}
